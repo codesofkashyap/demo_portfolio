@@ -1,6 +1,6 @@
 # KashyapOS Portfolio
 
-A retro-futuristic personal portfolio for Kashyap Patel, built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion.
+A retro-futuristic personal portfolio (just messing around and havin fun), built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion.
 
 ## Tech Stack
 
