@@ -3,8 +3,8 @@ export const links = {
   emailLabel: 'kpate276@asu.edu',
   linkedin: 'https://linkedin.com/in/kashyap-p4tel',
   linkedinLabel: 'linkedin.com/in/kashyap-p4tel',
-  github: '#',
-  githubLabel: 'GitHub placeholder',
+  github: 'https://github.com/codesofkashyap',
+  githubLabel: 'github.com/codesofkashyap',
   resume: '/resume.pdf'
 };
 

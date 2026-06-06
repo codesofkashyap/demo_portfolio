@@ -84,7 +84,7 @@ export default function Home() {
                   </div>
                   <div className="flex items-center justify-between border border-slate-600 bg-ink/70 p-3">
                     <span className="text-slate-300">systems</span>
-                    <span className="text-electric">ai + backend + ux</span>
+                    <span className="text-electric">AI + full stack + cloud</span>
                   </div>
                   <div className="border border-slate-600 bg-ink/70 p-3">
                     <p className="text-slate-300">current_process</p>
@@ -143,8 +143,7 @@ export default function Home() {
               <div>
                 <p className="font-mono text-sm text-phosphor">/public/resume.pdf</p>
                 <p className="mt-2 text-slate-300">
-                  Place the latest PDF resume in the public folder and this button will download or
-                  open it from the static build.
+                  A quick look at my Resume
                 </p>
               </div>
               <a href={links.resume} className="retro-button px-5 py-3 text-center font-mono text-sm font-bold text-[#fffbea]">
