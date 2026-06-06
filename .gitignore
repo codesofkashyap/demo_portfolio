@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.vercel
+.netlify
+*.log
+.DS_Store
+dist
+coverage
